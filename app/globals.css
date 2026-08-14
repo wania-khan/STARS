@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Phudu:wght@300..900&family=Sora:wght@100..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+h1{
+  font-family: "Phudu", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 700;
+  letter-spacing: normal;
+  font-size: 32px;
+}
+.sora {
+  font-family: 'Sora', sans-serif;
+}
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+  --colorWhite: #fff;
+  --colorBlack: #000;
+  --colorPink: #df1995;
+  --colorWhitePink: #ffe5f5;
+  --colorLightPink: #ffd2ef;
+  --colorBabyPink: #ffddf3;
+  --colorPalePink: #ffecf8;
+  --colorBlushPink: #fff3fb;
+  --colorLinkPink: #ff90d8;
+  --colorMiddletonPink: #fff9fd;
+  --colorPinkyGrey: #f9f6f8;
+  --colorPlatinumGrey: #fafafa;
+  --colorGrey: #f1efef;
+  --colorDarkGrey: silver;
+  --colorDarkerGrey: #868686;
+  --colorDarkBlue: #1f2a38;
+  --colorBrightPink: #ff78cf;
+  --colorWrongAnswer: #ffa4a4;
+  --colorRightAnswer: #b2f1b7;
+  --spacer0: 0.8333rem;
+  --spacer1: 1.6667rem;
+  --spacer2: 4.3056rem;
+  --spacer3: 5.5556rem;
+  --spacer4: 7.2222rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+@media screen and (max-width: 460px) {
+  .trending-grid{
+    grid-template-columns: auto;
+  }
+  .professions-button{
+    display: none;
+  }
+}
+.container {
+
+  display: flex;
+  white-space: nowrap;
+  width: 100%;
+  height: clamp(3em, 10vw, 6em);
+  overflow: hidden;
+  font-family: sans-serif;
+
+}
+
+
+.loop-text {
+  font-size: clamp(2.5rem, 8vw, 5.5rem);
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 0 0.25em;
+}
+
+.loop-text {
+  animation: loopText 5s infinite linear;      
+}
+
+@keyframes loopText {
+
+from {
+    transform: translateX(0);
+ }
+
+to {
+    transform: translateX(-100%);
+ }
+
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1150px) {
+  .pine-image{
+    width: 400px;
+  }
+}
+
+.custom-scrollbar {
+  overflow: auto;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #202020;
+  margin: 6px 0;
+  overflow: hidden;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #8bc7ff;
+  border-radius: 100px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+@media screen and (min-width: 930px) and (max-width: 1000px) {
+  .footer-slider{
+    margin-top: -18px;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 929px) {
+  .footer-slider{
+    margin-top: -35px;
+  }
+}
+@media screen and (min-width: 670px) and (max-width: 767px) {
+  .footer-slider{
+    margin-top: -55px;
+  }
+}
+@media screen and (min-width: 578px) and (max-width: 669px) {
+  .footer-slider{
+    margin-top: -65px;
+  }
+}
+@media screen and (min-width: 500px) and (max-width: 577px) {
+  .footer-slider{
+    margin-top: -74px;
+  }
+}
+@media screen and (min-width: 400px) and (max-width: 499px) {
+  .footer-slider{
+    margin-top: -80px;
+  }
+}
+@media screen and (min-width: 360px) and (max-width: 399px) {
+  .footer-slider{
+    margin-top: -92px;
+  }
+}
+@media screen and (min-width: 300px) and (max-width: 359px) {
+  .footer-slider{
+    margin-top: -100px;
+  }
+}
+.swiper-pagination-bullet {
+  background-color: #d1d1d1 !important;
+}
+
+.swiper-pagination-bullet .swiper-pagination-bullet-active{
+  background-color: #ff5733 !important;
+}
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+    transform-origin: center;
+  }
+  100% {
+    transform: rotate(360deg);
+    transform-origin: center;
+  }
+}
+
+.rotatingPath {
+  animation: rotate 3s linear infinite;
+}
