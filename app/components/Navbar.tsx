@@ -1,4 +1,6 @@
 "use client";
+
+import dynamic from "next/dynamic";
 import React, { useState, useRef, useEffect } from "react";
 import SearchIcon from "/public/assets/images/search.png";
 import Image from "next/image";
@@ -8,8 +10,13 @@ import actressDataRaw from "../constants/actressData.json";
 import ArrowRight from "/public/assets/images/arrow-right.png";
 import Sad from "/public/assets/images/sad.png";
 import CloseIcon from "/public/assets/svgs/close.svg"
-import Lottie from "lottie-react";
+
 import groovyWalkAnimation from "../../lottie.json";
+
+const Lottie = dynamic(() => import("lottie-react"), {
+  ssr: false,
+});
+
 interface Actress {
   name: string;
   profileUrl?: string;
